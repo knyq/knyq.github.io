@@ -100,6 +100,8 @@
   .contact .sub{margin-left:auto;margin-right:auto;max-width:560px}
   .contact .btns{justify-content:center}
 
+  .mailbox{display:inline-block;margin:0 auto 20px;padding:12px 20px;border:1px dashed var(--line);border-radius:10px;background:var(--card);font-size:1.05rem;color:var(--txt);user-select:all}
+  button.btn{font-family:inherit;cursor:pointer}
   footer{padding:26px 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 
   @media (max-width:680px){
@@ -132,7 +134,7 @@
     <p class="role"><b>Apprenti Systèmes &amp; Réseaux</b> · Licence Pro Administration et Sécurité des Systèmes et des Réseaux</p>
     <p class="pitch">Étudiant en alternance au sein de l'équipe Systèmes et Réseaux du Cercle des Vacances (Paris). Intéressé par l'infrastructure, les réseaux et la cybersécurité, j'aime aussi automatiser les tâches répétitives avec des scripts.</p>
     <div class="btns">
-      <a class="btn primary" href="mailto:wassil.boujjaadia77@gmail.com"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> Me contacter</a>
+      <a class="btn primary" href="#contact"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> Me contacter</a>
       <a class="btn" href="CV_Wassil_BOUJJAADIA.pdf" download><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Télécharger mon CV</a>
       <a class="btn" href="https://github.com/knyq" target="_blank" rel="noopener">GitHub <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
     </div>
@@ -291,8 +293,12 @@
   <div class="wrap">
     <h2><span class="n mono">06.</span>Contact</h2>
     <p class="sub">Une question, une opportunité ? N'hésitez pas à m'écrire.</p>
-    <div class="btns">
-      <a class="btn primary" href="mailto:wassil.boujjaadia77@gmail.com"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> wassil.boujjaadia77@gmail.com</a>
+    
+      <div class="mailbox mono" id="mail">wassil.boujjaadia77@gmail.com</div>
+      <div class="btns">
+        <button class="btn primary" type="button" id="copy"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> <span>Copier l'adresse</span></button>
+        <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=wassil.boujjaadia77@gmail.com" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> Écrire via Gmail</a>
+        <a class="btn" href="mailto:wassil.boujjaadia77@gmail.com"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> Ma messagerie</a>
       <a class="btn" href="CV_Wassil_BOUJJAADIA.pdf" download><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Télécharger mon CV</a>
       <a class="btn" href="https://github.com/knyq" target="_blank" rel="noopener">GitHub <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
     </div>
@@ -303,5 +309,13 @@
   © 2026 Wassil BOUJJAADIA
 </footer>
 
+<script>
+document.getElementById('copy').addEventListener('click',function(){
+  var b=this, t=b.querySelector('span'), a='wassil.boujjaadia77@gmail.com';
+  function ok(){t.textContent='Adresse copiée !';setTimeout(function(){t.textContent="Copier l'adresse"},2000)}
+  if(navigator.clipboard){navigator.clipboard.writeText(a).then(ok,function(){fallback()})}else{fallback()}
+  function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('mail'));var sel=getSelection();sel.removeAllRanges();sel.addRange(r);try{document.execCommand('copy');ok()}catch(e){}}
+});
+</script>
 </body>
 </html>
